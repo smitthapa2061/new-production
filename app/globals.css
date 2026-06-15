@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #0a0e14;
+}
+
+::selection {
+  background-color: #e8273a;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f5f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #0a0e14;
+  border-radius: 0px;
+}
+
+/* Section number eyebrow */
+.eyebrow {
+  font-family: var(--font-mono);
+  letter-spacing: 0.25em;
+}
+
+/* Diagonal cut accent used across section headers */
+.cut-corner {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Swiper overrides */
+.team-swiper .swiper-button-prev,
+.team-swiper .swiper-button-next {
+  color: #0a0e14;
+  width: 44px;
+  height: 44px;
+  background: #ffffff;
+  border: 1px solid #e4e7eb;
+  border-radius: 0;
+}
+.team-swiper .swiper-button-prev:after,
+.team-swiper .swiper-button-next:after {
+  font-size: 16px;
+  font-weight: 700;
+}
+.team-swiper .swiper-button-prev:hover,
+.team-swiper .swiper-button-next:hover {
+  background: #0a0e14;
+  color: #ffffff;
+}
