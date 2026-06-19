@@ -47,7 +47,7 @@ export default function Stats() {
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
         <SectionHeading
-          eyebrow="ACHIEVEMENTS SINCE 2020"
+          eyebrow="ACHIEVEMENTS SINCE 2018"
           title="NUMBERS THAT SPEAK"
           dark
         />

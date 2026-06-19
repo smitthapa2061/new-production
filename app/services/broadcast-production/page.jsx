@@ -41,7 +41,7 @@ export default function broadcastProd() {
 
                         {/* TITLE */}
                         <h1 className="font-display text-4xl lg:text-5xl font-bold text-ink mb-6">
-                            {service.title} <span className="text-red-600"> Management </span>
+                            {service.title} 
                         </h1>
 
                         {/* DESCRIPTION */}

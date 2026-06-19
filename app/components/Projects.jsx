@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowUpRight, Users, Trophy, Eye, Gamepad2 } from "lucide-react";
 import { projects } from "@/lib/data";
 import { SectionHeading } from "./Services";
-
+import Link from "next/link";
 export default function Projects() {
 
 
@@ -37,12 +37,12 @@ const getYouTubeId = (url) => {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeading eyebrow="A SELECTION OF" title="OUR PROJECTS" />
-          <a
-            href="#contact"
-            className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold tracking-[0.15em] text-ink/70 hover:text-electric-red transition-colors"
-          >
-            EXPLORE 100+ MORE <ArrowUpRight size={16} />
-          </a>
+       <Link
+  href="/moreStreams"
+  className="inline-flex items-center gap-2 px-7 py-3.5 border border-ink/15 text-sm font-semibold tracking-[0.15em] hover:border-electric-red hover:text-electric-red transition-colors"
+>
+  EXPLORE 100+ MORE <ArrowUpRight size={16} />
+</Link>
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
@@ -132,12 +132,12 @@ const getYouTubeId = (url) => {
         </div>
 
         <div className="sm:hidden mt-10 flex justify-center">
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-2 px-7 py-3.5 border border-ink/15 text-sm font-semibold tracking-[0.15em] hover:border-electric-red hover:text-electric-red transition-colors"
-          >
-            EXPLORE 100+ MORE <ArrowUpRight size={16} />
-          </a>
+         <Link
+  href="/moreStreams"
+  className="inline-flex items-center gap-2 px-7 py-3.5 border border-ink/15 text-sm font-semibold tracking-[0.15em] hover:border-electric-red hover:text-electric-red transition-colors"
+>
+  EXPLORE 100+ MORE <ArrowUpRight size={16} />
+</Link>
         </div>
       </div>
     </section>
